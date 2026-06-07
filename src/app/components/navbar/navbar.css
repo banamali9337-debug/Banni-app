@@ -1,0 +1,15 @@
+nav {
+  background: #1976d2;
+  padding: 15px;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
